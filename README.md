@@ -29,15 +29,16 @@ My full work history list is on [LinkedIn](https://linkedin.com/in/andysavage).
 - [hongkongkiwi-cloudflare](https://github.com/hongkongkiwi-cloudflare): apps and services on Cloudflare Workers.
 - [hongkongkiwi-opnsense](https://github.com/hongkongkiwi-opnsense): plugins and packages for OPNsense routers.
 - [hongkongkiwi-apps](https://github.com/hongkongkiwi-apps): personal apps and experiments.
+- [hongkongkiwi-archive](https://github.com/hongkongkiwi-archive): archived repos from over the years, kept read-only. Old code, still interesting.
 
 A few repos I like:
 
-- [docx-mcp](https://github.com/hongkongkiwi/docx-mcp): MCP server for Word `.docx` files (Rust)
+- [docx-mcp](https://github.com/hongkongkiwi-archive/docx-mcp): MCP server for Word `.docx` files (Rust, archived)
 - [research-master](https://github.com/hongkongkiwi/research-master): search academic papers through an LLM, as a CLI and MCP server (Rust)
 - [rusty-commit](https://github.com/hongkongkiwi/rusty-commit): AI commit message generator with 16+ providers (Rust)
-- [super-mcp](https://github.com/hongkongkiwi/super-mcp): sandboxed proxy for MCP servers (Rust)
-- [elevenlabs-cli](https://github.com/hongkongkiwi/elevenlabs-cli): CLI and MCP mode for the ElevenLabs audio platform (Rust)
-- [node-apple-tv-remote](https://github.com/hongkongkiwi/node-apple-tv-remote): control an Apple TV from Node.js (JavaScript)
+- [super-mcp](https://github.com/hongkongkiwi-archive/super-mcp): sandboxed proxy for MCP servers (Rust, archived)
+- [elevenlabs-cli](https://github.com/hongkongkiwi-archive/elevenlabs-cli): CLI and MCP mode for the ElevenLabs audio platform (Rust, archived)
+- [node-apple-tv-remote](https://github.com/hongkongkiwi-archive/node-apple-tv-remote): control an Apple TV from Node.js (JavaScript, archived)
 
 ## GitHub stats
 
